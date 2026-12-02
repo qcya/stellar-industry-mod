@@ -1,0 +1,42 @@
+Chaos Island assets and visual effects from Draconic Evolution and Brandon's Core
+Copyright (c) 2013-2023 brandon3055 and contributors.
+
+Draconic Evolution for Minecraft 1.21.1, build 3.1.4.633
+https://github.com/Draconic-Inc/Draconic-Evolution/tree/6251e32bc93eb4bfcd910236ec1eaa6546516229
+https://github.com/Draconic-Inc/Draconic-Evolution/blob/6251e32bc93eb4bfcd910236ec1eaa6546516229/LICENSE.md
+
+Brandon's Core for Minecraft 1.21.1, build 3.2.1.309
+https://github.com/Draconic-Inc/BrandonsCore/tree/1.21
+https://github.com/Draconic-Inc/BrandonsCore/blob/1.21/LICENSE.md
+
+The imported artwork and sounds are available under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Draconic Evolution contributed the Chaos Crystal and Chaos Shard OBJ meshes,
+crystal surface and animated infused obsidian sprites, guardian and guard
+crystal skins, guard crystal beam, boss bar atlas, chaos field texture, and
+ambient, crystal and shield impact sounds. PNG, OGG, OBJ and animation data
+retain their original bytes. Shader namespaces and vector uniform declarations
+are adapted for NeoForge.
+
+The chaos block and shield effects are from Draconic Evolution. The chaos
+entity effect and its GLSL includes are from Brandon's Core. Adapted algorithms
+and shaders carry their upstream credits and use the permissions in the
+upstream licenses linked above. The terrain adapts the upstream ChaosIslandFeature,
+GuardianFightManager and Brandon's Core 2D SimplexNoise by Stefan Gustavson and
+Karsten Schmidt. The boss overlay adapts CustomBossInfoHandler. Source for these
+adaptations lives in cn/fractalblock/chaos and assets/stellar_chaos in the Stellar
+Industry mod source tree.
+
+The Chaos Implosion port adapts EntityChaosImplosion, ParticleChaosImplosion and
+ProcessChaosImplosion from the working Draconic Evolution 1.12.2 implementation.
+https://github.com/Draconic-Inc/Draconic-Evolution/tree/5c29fe1e4c2544ae159253dcdeedacadcb0e8c51
+https://github.com/Draconic-Inc/Draconic-Evolution/blob/5c29fe1e4c2544ae159253dcdeedacadcb0e8c51/LICENSE
+
+The reactor_core_model.obj wave mesh and particles.png tracer atlas are unchanged
+from the 3.1.4.633 archive and match the assets used by the original effect.
+The port retains the original ambience, emitter cadence, detonation timing and
+fading white spheres. The original implosion has no dedicated detonation sound.
+The source of the derived port is published with Stellar Industry's mod source.
+https://github.com/qcya/stellar-industry-mod

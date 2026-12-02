@@ -1,0 +1,19 @@
+{
+  "advancement.fractalblock.chaos_master.title": "混沌主宰",
+  "advancement.fractalblock.chaos_master.description": "击杀混沌守卫",
+  "entity.fractalblock.chaos_guardian": "混沌守卫",
+  "entity.fractalblock.chaos_guardian.shielded": "混沌守卫 · 剩余水晶 %s",
+  "entity.fractalblock.chaos_guardian.break_crystals": "先摧毁剩余 %s 枚混沌水晶，才能伤害混沌守卫。",
+  "entity.fractalblock.chaos_guardian_crystal": "混沌水晶",
+  "block.fractalblock.chaos_crystal": "混沌晶体",
+  "block.fractalblock.chaos_crystal.locked": "击败混沌守卫后才能收取混沌晶体。",
+  "block.fractalblock.infused_obsidian": "龙力注入黑曜石",
+  "block.fractalblock.chiseled_infused_obsidian": "雕纹龙力注入黑曜石",
+  "item.fractalblock.chaos_shard": "混沌碎片",
+  "item.fractalblock.large_chaos_fragment": "大型混沌碎片",
+  "item.fractalblock.medium_chaos_fragment": "中型混沌碎片",
+  "item.fractalblock.small_chaos_fragment": "小型混沌碎片",
+  "death.attack.stellar_chaos_guardian": "%1$s 被 %2$s 吞噬",
+  "death.attack.stellar_chaos_guardian.item": "%1$s 被 %2$s 吞噬",
+  "death.attack.stellar_chaos_implosion": "%1$s 被混沌内爆吞噬"
+}

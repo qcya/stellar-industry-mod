@@ -1,0 +1,8 @@
+{
+  "death.attack.stellar_cursed_music_box": "%1$s受到了八音盒的诅咒而死",
+  "death.attack.stellar_cursed_music_box.player": "%1$s受到了八音盒的诅咒而死",
+  "item.fractalblock.cursed_music_box": "诅咒八音盒",
+  "item.stellar_curse.cursed_music_box.lore": "传说开启它的人将会受到不死的诅咒。",
+  "command.stellar_curse.stop.success": "已强制结束 %s 名玩家的八音盒诅咒",
+  "command.stellar_curse.stop.none": "所选玩家没有正在生效的八音盒诅咒"
+}

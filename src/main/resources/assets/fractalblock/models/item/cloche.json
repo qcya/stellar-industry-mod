@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fractalblock:item/cloche_art_pending"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "fractalblock:medium_chaos_fragment"
+    }
+  ],
+  "result": {
+    "id": "fractalblock:small_chaos_fragment",
+    "count": 9
+  }
+}

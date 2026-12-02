@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "create" }],
+  "category": "redstone",
+  "pattern": ["IGI", "GPG", "CRC"],
+  "key": {
+    "I": { "item": "create:iron_sheet" },
+    "C": { "item": "create:copper_sheet" },
+    "G": { "item": "minecraft:glass" },
+    "P": { "item": "minecraft:flower_pot" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "id": "fractalblock:cloche" }
+}

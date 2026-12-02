@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "fractalblock:chaos_island",
+  "step": "top_layer_modification"
+}

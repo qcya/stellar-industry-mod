@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "fractalblock:block/chiseled_infused_obsidian"
+  }
+}

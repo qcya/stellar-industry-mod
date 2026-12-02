@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "cap=false,facing=north,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base"
+    },
+    "cap=true,facing=north,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base"
+    },
+    "cap=false,facing=north,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_chamber"
+    },
+    "cap=true,facing=north,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_cap"
+    },
+    "cap=false,facing=east,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 90
+    },
+    "cap=true,facing=east,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 90
+    },
+    "cap=false,facing=east,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_chamber",
+      "y": 90
+    },
+    "cap=true,facing=east,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_cap",
+      "y": 90
+    },
+    "cap=false,facing=south,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 180
+    },
+    "cap=true,facing=south,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 180
+    },
+    "cap=false,facing=south,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_chamber",
+      "y": 180
+    },
+    "cap=true,facing=south,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_cap",
+      "y": 180
+    },
+    "cap=false,facing=west,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 270
+    },
+    "cap=true,facing=west,multiblockslave=false": {
+      "model": "fractalblock:block/cloche_base",
+      "y": 270
+    },
+    "cap=false,facing=west,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_chamber",
+      "y": 270
+    },
+    "cap=true,facing=west,multiblockslave=true": {
+      "model": "fractalblock:block/cloche_cap",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:end/kill_dragon",
+  "display": {
+    "icon": { "id": "fractalblock:chaos_shard" },
+    "title": { "translate": "advancement.fractalblock.chaos_master.title" },
+    "description": { "translate": "advancement.fractalblock.chaos_master.description" },
+    "frame": "challenge",
+    "hidden": true,
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "killed_chaos_guardian": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "type": "fractalblock:chaos_guardian" }
+          }
+        ],
+        "killing_blow": {
+          "source_entity": { "type": "minecraft:player" }
+        }
+      }
+    }
+  },
+  "requirements": [["killed_chaos_guardian"]]
+}

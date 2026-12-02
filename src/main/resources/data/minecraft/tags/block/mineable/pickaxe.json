@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "fractalblock:sink",
+    "fractalblock:cloche",
+    "webdisplays:screen",
+    "webdisplays:kb_left",
+    "webdisplays:kb_right",
+    "webdisplays:rctrl",
+    "webdisplays:redctrl",
+    "webdisplays:server",
+    "fractalblock:chaos_crystal",
+    "fractalblock:infused_obsidian",
+    "fractalblock:chiseled_infused_obsidian"
+  ]
+}

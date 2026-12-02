@@ -1,0 +1,13 @@
+/.gradle/
+/build/
+/dev-mods/
+/run/
+/runs/
+/logs/
+/.idea/
+/.vscode/
+/.env
+*.iml
+*.log
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar

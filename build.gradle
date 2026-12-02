@@ -1,0 +1,83 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.144' apply false
+}
+
+group = mod_group_id
+version = mod_version
+base.archivesName = 'StellarIndustry'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    if (findProperty('neoForgeMaven')) {
+        maven { url = uri(findProperty('neoForgeMaven')) }
+    }
+    mavenCentral()
+    maven { url = 'https://maven.neoforged.net/releases' }
+    maven { url = 'https://maven.aliyun.com/repository/public' }
+}
+
+def modsDir = file(findProperty('devMods') ?: 'dev-mods')
+def thresholdJar = file(findProperty('thresholdJar') ?: 'dev-mods/stellar_threshold-0.1.0.jar')
+def compileClasspath = findProperty('neoForgeClasspath')
+def createJar = new File(modsDir, 'create-1.21.1-6.0.10.jar')
+def compileMods = [
+    'voicechat-neoforge-1.21.1-2.6.22.jar',
+    'Jade-1.21.1-NeoForge-15.10.6.jar',
+    'Mekanism-1.21.1-10.7.19.85.jar',
+    'immersive_portals-6.1.3.1.jar',
+    'sophisticatedcore-1.21.1-1.5.32.2464.jar',
+    'sophisticatedbackpacks-1.21.1-3.26.21.2249.jar',
+    'ExplorersCompass-1.21.1-3.4.0-neoforge.jar',
+    'iris-neoforge-1.8.14-beta.1+mc1.21.1.jar'
+].collect { new File(modsDir, it) }
+def inputJars = compileMods + [createJar, thresholdJar]
+
+def checkBuildInputs = tasks.register('checkBuildInputs') {
+    doLast {
+        def missing = inputJars.findAll { !it.isFile() }
+        if (!missing.isEmpty()) {
+            throw new GradleException('Provide the mod JARs with -PdevMods and the Liminal Threshold companion ' +
+                'with -PthresholdJar. Missing:\n' + missing.join('\n'))
+        }
+        if (zipTree(thresholdJar).matching {
+            include 'cn/stellarindustry/threshold/LiminalThreshold.class'
+        }.isEmpty()) {
+            throw new GradleException('The selected Liminal Threshold JAR lacks LiminalThreshold.class.')
+        }
+    }
+}
+
+def ponderDir = layout.buildDirectory.dir('create-compile-libs')
+def extractCreatePonder = tasks.register('extractCreatePonder', Sync) {
+    dependsOn checkBuildInputs
+    from({ zipTree(createJar) }) {
+        include 'META-INF/jarjar/ponder-*.jar'
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into ponderDir
+}
+
+dependencies {
+    compileOnly files(inputJars)
+    compileOnly fileTree(ponderDir) { include '*.jar' }
+    if (compileClasspath) {
+        compileOnly files(file(compileClasspath).readLines('UTF-8').findAll { it.trim() }.collect { file(it) })
+    } else {
+        compileOnly 'com.llamalad7:mixinextras-common:0.4.1'
+    }
+}
+
+if (!compileClasspath) {
+    apply plugin: 'net.neoforged.moddev'
+    neoForge {
+        version = neo_version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    dependsOn extractCreatePonder
+    options.encoding = 'UTF-8'
+    options.release = 21
+}

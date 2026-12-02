@@ -1,0 +1,16 @@
+{
+  "block.fractalblock.fractal": "“毒蘑菇”",
+  "itemGroup.xinghai_industry.main": "星海工业",
+  "itemGroup.xinghai_industry.building": "星海工业 · 建筑材料",
+  "item.fractalblock.tab_icon": "星海工业",
+  "block.fractalblock.sink": "水槽",
+  "config.jade.plugin_fractalblock.blaze_burner_fuel": "烈焰人燃烧室剩余时间",
+  "tooltip.fractalblock.blaze_burner_fuel": "燃烧剩余 %s",
+  "tooltip.fractalblock.origin.backrooms": "星海工业 - 后室",
+  "tooltip.fractalblock.origin.draconic_evolution": "星海工业 - 龙之研究",
+  "item.fractalblock.chaos_guardian_test": "混沌守卫生成器",
+  "item.fractalblock.chaos_crystal_test": "混沌水晶生成器",
+  "item.fractalblock.chaos_crystal": "混沌晶体（安全）",
+  "item.fractalblock.chaos_crystal_dangerous": "混沌晶体（危险）",
+  "message.fractalblock.chaos_test_clearance": "这里空间不足，试试右击空旷处的方块。"
+}

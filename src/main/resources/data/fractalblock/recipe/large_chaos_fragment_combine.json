@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "fractalblock:medium_chaos_fragment"
+    }
+  },
+  "result": {
+    "id": "fractalblock:large_chaos_fragment",
+    "count": 1
+  }
+}

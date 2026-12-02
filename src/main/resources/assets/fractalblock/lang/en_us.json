@@ -1,0 +1,16 @@
+{
+  "block.fractalblock.fractal": "Fractal Body",
+  "itemGroup.xinghai_industry.main": "Xinghai Industry",
+  "itemGroup.xinghai_industry.building": "Xinghai Industry Building Materials",
+  "item.fractalblock.tab_icon": "Xinghai Industry",
+  "block.fractalblock.sink": "Sink",
+  "config.jade.plugin_fractalblock.blaze_burner_fuel": "Blaze Burner burn time",
+  "tooltip.fractalblock.blaze_burner_fuel": "Burn time remaining %s",
+  "tooltip.fractalblock.origin.backrooms": "Xinghai Industry - Backrooms",
+  "tooltip.fractalblock.origin.draconic_evolution": "Xinghai Industry - Draconic Evolution",
+  "item.fractalblock.chaos_guardian_test": "Chaos Guardian Spawner",
+  "item.fractalblock.chaos_crystal_test": "Guardian Crystal Spawner",
+  "item.fractalblock.chaos_crystal": "Chaos Crystal (Safe)",
+  "item.fractalblock.chaos_crystal_dangerous": "Chaos Crystal (Dangerous)",
+  "message.fractalblock.chaos_test_clearance": "Right-click a block in an open area to spawn the test entity."
+}

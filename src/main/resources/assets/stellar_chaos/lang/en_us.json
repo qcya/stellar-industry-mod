@@ -1,0 +1,19 @@
+{
+  "advancement.fractalblock.chaos_master.title": "Master of Chaos",
+  "advancement.fractalblock.chaos_master.description": "Defeat the Chaos Guardian",
+  "entity.fractalblock.chaos_guardian": "Chaos Guardian",
+  "entity.fractalblock.chaos_guardian.break_crystals": "Destroy the remaining Guardian Crystals (%s) before attacking the Chaos Guardian.",
+  "entity.fractalblock.chaos_guardian.shielded": "Chaos Guardian ? Shields %s",
+  "entity.fractalblock.chaos_guardian_crystal": "Guardian Crystal",
+  "block.fractalblock.chaos_crystal": "Chaos Crystal",
+  "block.fractalblock.chaos_crystal.locked": "Defeat the Chaos Guardian to release the crystal.",
+  "block.fractalblock.infused_obsidian": "Dragon-Infused Obsidian",
+  "block.fractalblock.chiseled_infused_obsidian": "Chiseled Dragon-Infused Obsidian",
+  "item.fractalblock.chaos_shard": "Chaos Shard",
+  "item.fractalblock.large_chaos_fragment": "Large Chaos Fragment",
+  "item.fractalblock.medium_chaos_fragment": "Medium Chaos Fragment",
+  "item.fractalblock.small_chaos_fragment": "Small Chaos Fragment",
+  "death.attack.stellar_chaos_guardian": "%1$s was consumed by %2$s",
+  "death.attack.stellar_chaos_guardian.item": "%1$s was consumed by %2$s",
+  "death.attack.stellar_chaos_implosion": "%1$s was consumed by a chaos implosion"
+}

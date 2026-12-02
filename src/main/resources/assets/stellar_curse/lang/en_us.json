@@ -1,0 +1,8 @@
+{
+  "death.attack.stellar_cursed_music_box": "%1$s died from the music box's curse",
+  "death.attack.stellar_cursed_music_box.player": "%1$s died from the music box's curse",
+  "item.fractalblock.cursed_music_box": "Cursed Music Box",
+  "item.stellar_curse.cursed_music_box.lore": "Legend has it that whoever opens it will be cursed with undeath.",
+  "command.stellar_curse.stop.success": "Stopped the music box curse for %s player(s)",
+  "command.stellar_curse.stop.none": "None of the selected players are cursed by the music box"
+}

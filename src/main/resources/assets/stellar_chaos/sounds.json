@@ -1,0 +1,14 @@
+{
+  "chaos_chamber_ambient": {
+    "sounds": [{ "name": "stellar_chaos:chaos_chamber_ambient", "stream": true }]
+  },
+  "guardian_thonk": {
+    "sounds": ["stellar_chaos:guardian_thonk"]
+  },
+  "shield_strike": {
+    "sounds": ["stellar_chaos:shield_strike"]
+  },
+  "implosion_boom": {
+    "sounds": [{ "name": "stellar_chaos:boom", "attenuation_distance": 256 }]
+  }
+}

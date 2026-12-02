@@ -1,0 +1,13 @@
+Garden Cloche model, materials, textures and item transforms from Immersive
+Engineering 12.4.2-194 by BluSunrize, Damien A.W. Hazard and contributors.
+The original cloche model credits BluSunrize in the OBJ header.
+
+The client downloads and verifies the five compressed byte ranges for the
+cloche resources in the author's original release archive. The local cache
+is stored in the client instance's third-party directory.
+https://modrinth.com/mod/immersiveengineering/version/uNRARSH2
+https://www.curseforge.com/minecraft/mc-mods/immersive-engineering/files/6733669
+https://github.com/BluSunrize/ImmersiveEngineering/blob/1.21.1/LICENSE
+
+Stellar Industry supplies the machine implementation, Minecraft container
+screen, Ponder guide, and loading indicators.
